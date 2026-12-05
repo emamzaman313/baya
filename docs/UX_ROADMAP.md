@@ -68,3 +68,22 @@ This roadmap is based on the current repository prototype and its documented lim
 ## Important backend finding
 
 The repository documentation says BAYA currently uses browser-local `localStorage`, has no configured Supabase project, and uses a client-side creator PIN that is not a security boundary. The connected Supabase accounts currently expose projects named `farhangnama`, `riwayat-mandegar`, `kaveh-avenger`, `rahe-talabegi-app`, and `naqsh-negar`; none is clearly BAYA. No database was changed as part of this UX work.
+
+
+## BAYA Next workspace foundation — implemented on `ux/simplify-interface`
+
+- Added `baya-next.js`, a separately namespaced workspace loaded after the existing compressed prototype.
+- Added a unified RTL navigation shell and page entry points for dashboard, today, Main Quest, tasks, side quests, planner, focus, fitness, study, sleep, analytics, achievements, life map, weekly review, journal, consistency calendar, profile, creator panel, planning assistant, backup, and settings.
+- Added local create / complete / delete flows for core records, a 25-minute focus timer with session history, weekly-review capture, JSON export/import validation, light/dark theme toggle, and local progress summaries.
+- New data is isolated under `baya.next.v1`; the existing prototype's storage keys and compressed source are not intentionally overwritten.
+- The legacy interface remains accessible through the “بازگشت به نسخهٔ فعلی” control.
+
+### Explicit limitations of this first implementation
+
+- This is a local-first foundation, not a finished production release. The new workspace has not yet been browser-tested in this environment.
+- Data in the new workspace is stored only in the current browser and does not sync across devices.
+- The planning assistant is rule-based and does not call an AI model.
+- Creator/admin UI is informational only; it does not provide real authentication, member administration, or secure permissions.
+- The calendar heatmap is currently a compact activity indicator, not a date-accurate historical calendar.
+- Fitness, study, sleep, and journal currently support basic record capture; advanced metrics, reminders, charts, editing, and richer workflows remain to be implemented.
+- No Supabase project has been identified as belonging to BAYA. No database or production deployment was changed.
