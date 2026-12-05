@@ -63,3 +63,23 @@ The Supabase integration is **not configured or connected yet**. No project URL 
 ## Language
 
 The user interface is currently Persian (Farsi) and RTL. Documentation is written in English for maintainability.
+
+
+## انتشار سایت با GitHub Pages
+
+نسخهٔ ایستا برای میزبانی مستقیم GitHub Pages در شاخهٔ `gh-pages` آماده شده است.
+
+- نشانی نهایی: https://emamzaman313.github.io/baya/
+- فایل ورودی: `index.html`
+- فایل برنامهٔ جدید: `baya-next.js`
+- پردازش Jekyll با `.nojekyll` غیرفعال شده است.
+- برنامه بدون سرور و بک‌اند اجرا می‌شود و داده‌های محیط جدید را در مرورگر ذخیره می‌کند.
+
+### فعال‌سازی اولیهٔ میزبانی
+
+در مخزن GitHub به مسیر Settings → Pages برو و در بخش Build and deployment:
+1. گزینهٔ Source را روی **Deploy from a branch** قرار بده.
+2. Branch را روی **gh-pages** و پوشه را روی **/(root)** بگذار.
+3. Save را بزن و پس از پایان انتشار، نشانی بالا را باز کن.
+
+هر commit جدید روی شاخهٔ `gh-pages` به‌صورت خودکار توسط GitHub Pages منتشر می‌شود. این تنظیم اولیه از طریق ابزار متصل GitHub در این نشست قابل تغییر نبود؛ بنابراین تا انجام آن، نشانی بالا هنوز تضمین‌شده و فعال‌شده نیست.
