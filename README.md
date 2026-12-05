@@ -6,7 +6,7 @@ BAYA is a Persian-first, RTL personal-development dashboard that organizes growt
 
 The current deliverable is a self-contained HTML prototype:
 
-- `index.html` — dashboard UI and client-side application logic
+- `index.html` — GitHub Pages entry point; it decodes the bundled compressed original HTML at runtime
 - Persian interface with right-to-left layout
 - Dashboard, Main Quest, Tasks, Side Quests, Fitness, Study, Sleep, Statistics, Member Profile, Creator Panel, and Settings
 - Local browser persistence using `localStorage`
