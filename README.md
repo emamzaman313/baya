@@ -4,6 +4,11 @@ BAYA is a Persian-first, RTL personal-development dashboard that organizes growt
 
 ## Current application
 
+The `ux/simplify-interface` branch also contains an opt-in BAYA Next workspace:
+- `baya-next.js` — a separately namespaced RTL workspace with dedicated page views and local workflows.
+- New workspace records use the `baya.next.v1` localStorage namespace; the legacy prototype remains available.
+- The new workspace is a local-first implementation foundation. It is not yet a cloud-synced or production-authenticated system.
+
 The current deliverable is a self-contained HTML prototype:
 
 - `index.html` — GitHub Pages entry point; it decodes the bundled compressed original HTML at runtime
